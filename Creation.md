@@ -1,5 +1,3 @@
-# Creating Angular project
-
 ## Requirement
 Install [node](https://nodejs.org/en/download/)
 
@@ -7,7 +5,6 @@ Install [node](https://nodejs.org/en/download/)
 Create an app : `ng new test`, accept and choose Scss (or other)
 
 ## Add Angular Material
-
 `npm install --save @angular/material @angular/cdk @angular/animations`  
 
 In _app.module.ts_, add :  
@@ -20,8 +17,7 @@ In _app.module.ts_, add :
 `export class AppModule { }`
 
 ### Import component modules
-
-Create 'custom.module.ts' in _src/app_ :  
+In _src/app_, create 'custom.module.ts' :  
 `import { MatButtonModule, MatCheckboxModule } from '@angular/material';`  
 `import { NgModule } from '@angular/core';`  
 `@NgModule({`  
