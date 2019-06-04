@@ -38,3 +38,6 @@ In _src/main.ts_, add :
 ### Add Material icon
 In _src/index.html_, add :
 `<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">`
+
+## Start
+`ng serve -o`
