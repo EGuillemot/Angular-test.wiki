@@ -2,7 +2,7 @@
 Install [node](https://nodejs.org/en/download/)
 
 # Basic app
-Create an app : `ng new test`, accept and choose Scss (or other)
+Create an app : `ng new test`, say Yes to Angular routing and choose Scss (or other)
 
 Start the app : `ng serve -o`
 
