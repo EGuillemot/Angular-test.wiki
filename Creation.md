@@ -18,6 +18,12 @@ In _app.module.ts_, add :
 `})`  
 `export class AppModule { }`
 
+## Add gesture support
+`npm install --save hammerjs`
+
+In _src/main.ts_, add :
+`import 'hammerjs';`
+
 ## Import component modules
 In _src/app_, `ng g module shared`
 
@@ -37,15 +43,7 @@ In _src/style.scss_, add :
 `@import "~@angular/material/prebuilt-themes/indigo-pink.css";`
 
 ## Use Angular Material's font
-In _src/index.html_, add :  
-`<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">`
-
-## Add gesture support
-`npm install --save hammerjs`
-
-In _src/main.ts_, add :
-`import 'hammerjs';`
+In _src/index.html_, add : `<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">`
 
 ## Add Material icon
-In _src/index.html_, add :
-`<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">`
+In _src/index.html_, add : `<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">`
