@@ -18,7 +18,7 @@ In _src/app_, `ng g component layout`
 
 In _layout.component.html_, replace all with :  
 `<div fxLayout="row wrap" fxLayoutAlign="center center" class="layout-wrapper">`  
-`  <div fxFlex="80%" fxFlex.lt-md="100%" class="flex-wrapper">`  
+`  <div fxFlex="90%" fxFlex.lt-md="100%" class="flex-wrapper">`  
 `      <ng-content></ng-content>`  
 `  </div>`  
 `</div>`
@@ -31,7 +31,7 @@ In _layout.component.scss_, add :
 `    height: 100%;`  
 `}`
 
-In _app.component.html_, replace all with :  
+In _app.component.html_, add the following around <router-outlet> :  
 `<app-layout>`  
 `  <router-outlet></router-outlet>`  
 `</app-layout>`
