@@ -9,7 +9,8 @@
 `})`  
 `export class SharedModule { }`  
 
-## In _src/app_, `ng g component home`
+## In _src/app_,  
+`ng g component home`
 
 ### In _home.component.html_, replace all with :  
 `<section fxLayout="column" fxFlexAlign="stretch">`  
