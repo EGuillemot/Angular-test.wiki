@@ -21,3 +21,11 @@ In _src/app/app.component.ts_, add :
 `    firebase.initializeApp(config);`  
 `  }`  
 `}`
+
+
+
+
+SAID I SHOULD RUN `npm audit fix` or `npm audit`
+
+
+
