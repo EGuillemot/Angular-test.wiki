@@ -22,10 +22,51 @@ In _src/app/app.component.ts_, add :
 `  }`  
 `}`
 
+DID RUN `npm audit` and `npm audit fix`
 
+# Activate authentification
+## In Firebase
+Activate authentification on Firebase and choose mail/password connexion mode
 
+## Create methods
+Then run `ng g c services/auth`  
+In _src/app/services/auth/auth.component.ts_, add :  
+`...`  
+`import * as firebase from 'firebase';`  
+`...`  
+`export class AuthComponent implements OnInit {`  
+`  ...`  
+`  createNewUser(email: string, password: string) {`  
+`    return new Promise(`  
+`      (resolve, reject) => {`  
+`        firebase.auth().createUserWithEmailAndPassword(email, password).then(`  
+`          () => {`  
+`            resolve();`  
+`          },`  
+`          (error) => {`  
+`            reject(error);`  
+`          }`  
+`        );`  
+`      }`  
+`    );`  
+`  }`  
+`  signInUser(email: string, password: string) {`  
+`    return new Promise(`  
+`      (resolve, reject) => {`  
+`        firebase.auth().signInWithEmailAndPassword(email, password).then(`  
+`          () => {`  
+`            resolve();`  
+`          },`  
+`          (error) => {`  
+`            reject(error);`  
+`          }`  
+`        );`  
+`      }`  
+`    );`  
+`  }`  
+`  signOutUser() {`  
+`    firebase.auth().signOut();`  
+`  }`  
+`}`  
 
-SAID I SHOULD RUN `npm audit fix` or `npm audit`
-
-
-
+## Add templates
