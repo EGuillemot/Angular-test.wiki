@@ -7,5 +7,5 @@
 [Routing](https://github.com/EGuillemot/Angular-test/wiki/Routing)  
 [Navigation](https://github.com/EGuillemot/Angular-test/wiki/Navigation)
 
-[Firebase authentication](https://github.com/EGuillemot/Angular-test/wiki/Firebase-authentication)  
-[Firebase integration](https://github.com/EGuillemot/Angular-test/wiki/Firebase-integration)
+[Firebase integration](https://github.com/EGuillemot/Angular-test/wiki/Firebase-integration)  
+[Firebase authentication](https://github.com/EGuillemot/Angular-test/wiki/Firebase-authentication)
