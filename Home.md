@@ -3,7 +3,7 @@
 
 [Basic app](https://github.com/EGuillemot/Angular-test/wiki/Creation)
 
-[Themes](https://github.com/EGuillemot/Angular-test/wiki/Themes)  
+[Themes use](https://github.com/EGuillemot/Angular-test/wiki/Themes)  
 [Component creation](https://github.com/EGuillemot/Angular-test/wiki/Component-creation-example)  
 [Responsive app](https://github.com/EGuillemot/Angular-test/wiki/Responsive-app)  
 [Routing](https://github.com/EGuillemot/Angular-test/wiki/Routing)  
