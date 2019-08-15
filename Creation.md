@@ -3,9 +3,11 @@ Install [**node**](https://nodejs.org/en/download/)
 
 # Basic app
 ### Create an app
+Where you want to create your app's folder :  
 `ng new test` : 'Yes' to Angular routing, choose Scss
 
 ### Start the app and open in browser
+In your app's folder : 
 `ng serve -o`
 
 # Add Angular Material
