@@ -1,49 +1,63 @@
 # Requirement
-Install [node](https://nodejs.org/en/download/)
+Install [**node**](https://nodejs.org/en/download/)
 
 # Basic app
-Create an app : `ng new test`, say 'Yes' to Angular routing and choose Scss (or other)
+### Create an app
+`ng new test` : 'Yes' to Angular routing, choose Scss
 
-Start the app : `ng serve -o`
+### Start the app and open in browser
+`ng serve -o`
 
 # Add Angular Material
-`npm install --save @angular/material @angular/cdk @angular/animations`  
+`npm install @angular/material @angular/cdk @angular/animations`
 
-In _app.module.ts_, add :  
-`import { BrowserAnimationsModule } from '@angular/platform-browser/animations';`  
-`@NgModule({`  
-`  ...`  
-`  imports: [BrowserAnimationsModule],`  
-`  ...`  
-`})`  
-`export class AppModule { }`
+In **_app.module.ts_**, add :  
+```typescript
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+@NgModule({
+  ...
+  imports: [BrowserAnimationsModule],
+  ...
+})
+export class AppModule { }
+```
 
 ## Add gesture support
 `npm install --save hammerjs`
 
-In _src/main.ts_, add :
-`import 'hammerjs';`
+In **_src/main.ts_**, add :
+```typescript
+import 'hammerjs';
+```
 
 ## Import component modules
-In _src/app_, `ng g module shared`
+In **_src/app_**, `ng g module shared`
 
-In _shared.module.ts_, add the exports array
+In **_shared.module.ts_**, add the **exports array**
 
-In _app.module.ts_, add :  
-`import { SharedModule } from './shared/shared.module';`  
-`@NgModule({`  
-`  ...`  
-`  imports: [SharedModule],`  
-`  ...`  
-`})`  
-`export class AppModule { }` 
-
-## Import a style
-In _src/style.scss_, add :
-`@import "~@angular/material/prebuilt-themes/indigo-pink.css";`
+In **_app.module.ts_**, add :
+```typescript
+import { SharedModule } from './shared/shared.module';
+@NgModule({
+  ...
+  imports: [SharedModule],
+  ...
+})
+export class AppModule { }
+```
 
 ## Use Angular Material's font
-In _src/index.html_, add : `<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">`
+In **_src/index.html_**, add :
+```html
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">
+...
+<body class="mat-typography">
+  ...
+</body>
+```
 
 ## Add Material icon
-In _src/index.html_, add : `<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">`
+In **_src/index.html_**, add :
+```html
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+```
