@@ -11,7 +11,7 @@ Install [**node**](https://nodejs.org/en/download/)
 # Add Angular Material
 `npm install @angular/material @angular/cdk @angular/animations`
 
-In **_app.module.ts_**, add :  
+In **_src/app/app.module.ts_**, add :  
 ```typescript
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 @NgModule({
@@ -33,9 +33,9 @@ import 'hammerjs';
 ## Import component modules
 In **_src/app_**, `ng g module shared`
 
-In **_shared.module.ts_**, add the **exports array**
+In **_src/app/shared/shared.module.ts_**, add the **exports array**
 
-In **_app.module.ts_**, add :
+In **_src/app/app.module.ts_**, add :
 ```typescript
 import { SharedModule } from './shared/shared.module';
 @NgModule({
