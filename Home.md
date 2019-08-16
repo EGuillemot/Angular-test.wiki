@@ -1,7 +1,7 @@
 # Summary
 ## Basics
 
-[Basic app](https://github.com/EGuillemot/Angular-test/wiki/Creation)
+[Basic app](https://github.com/EGuillemot/Angular-test/wiki/Basic-app)
 
 [[Example] Component creation](https://github.com/EGuillemot/Angular-test/wiki/%5BExample%5D-Component-creation)  
 [Responsive app](https://github.com/EGuillemot/Angular-test/wiki/Responsive-app)  
