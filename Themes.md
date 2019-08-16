@@ -1,6 +1,6 @@
 # Create themes
-Create _src/theme.scss_ :  
-```
+Create _src/**theme.scss**_ :  
+```scss
 @import '~@angular/material/theming';
 @include mat-core(); // always include only once per project
 
@@ -24,5 +24,7 @@ $theme-dark: mat-dark-theme($dark-primary, $dark-accent, $dark-warn);
 }
 ```
 
-In _src/style.scss_, add :  
-`@import 'theme.scss';`
+In _src/**style.scss**_, add :  
+```scss
+@import 'theme.scss';
+```
