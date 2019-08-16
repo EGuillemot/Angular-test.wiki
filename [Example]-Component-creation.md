@@ -14,7 +14,6 @@ export class SharedModule { }
 # Create component
 In _src/**app**_, `ng g component home`
 
-## Template
 In _src/app/home/**home.component.html**_, replace all with :
 ```html
 <section fxLayout="column" fxFlexAlign="stretch">
@@ -36,7 +35,6 @@ In _src/app/home/**home.component.html**_, replace all with :
 </section>
 ```
 
-## Styling
 In _src/app/home/**home.component.scss**_, add :
 ```scss
 section div p{
