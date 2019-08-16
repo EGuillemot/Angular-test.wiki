@@ -1,7 +1,6 @@
-# Responsive
 [Based on this article](https://code-maze.com/get-started-angular-material/)
 
-## Flex Layout
+# Add Flex Layout
 `npm install @angular/flex-layout`
 
 In _src/app/**app.module.ts**_, add :
@@ -15,7 +14,7 @@ import { FlexLayoutModule } from '@angular/flex-layout';
 export class AppModule { }
 ```
 
-## Layout
+# Create Layout
 In _src/**app**_, `ng g component layout`
 
 In _src/app/layout/**layout.component.html**_, replace all with :
